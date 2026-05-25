@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | SRMS</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom Modern CSS (one folder up) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Top Glass Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-premium">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-premium" href="#">
+        <i class="bi bi-mortarboard-fill me-2 text-primary"></i>SRMS Portal
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item">
+            <span class="nav-link text-white me-3" id="user-greeting">Student</span>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="btn btn-outline-danger btn-sm px-3 logout-btn" style="border-radius: 8px;">
+              <i class="bi bi-box-arrow-right me-1"></i>Logout
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Dashboard Section -->
+  <main class="container my-5 flex-grow-1 fade-in-section" id="student-dashboard-sec">
+    <!-- Profile Welcome Jumbotron -->
+    <div class="glass-card p-4 p-md-5 mb-5 text-center text-md-start">
+      <div class="row align-items-center">
+        <div class="col-md-9 mb-3 mb-md-0">
+          <h1 class="display-5 fw-bold text-white mb-2" id="student-welcome-title">Welcome Back!</h1>
+          <p class="lead text-secondary mb-0" id="student-welcome-subtitle">Student Academic Terminal</p>
+        </div>
+        <div class="col-md-3 text-center text-md-end">
+          <span class="fs-1 text-primary"><i class="bi bi-emoji-smile"></i></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Navigation Cards Grid -->
+    <h2 class="h4 text-secondary mb-4">Academic Quick Links</h2>
+    <div class="row g-4">
+      
+      <!-- Details Card -->
+      <div class="col-md-6 col-lg-4">
+        <a href="details.html" class="glass-card p-4 dashboard-card h-100">
+          <div class="card-icon">
+            <i class="bi bi-person-badge-fill"></i>
+          </div>
+          <h3 class="h5 fw-bold text-white mb-2">Personal Details</h3>
+          <p class="text-secondary small mb-0">View full enrollment profile, contact info, blood group, and address records.</p>
+        </a>
+      </div>
+
+      <!-- Marks Card -->
+      <div class="col-md-6 col-lg-4">
+        <a href="marks.html" class="glass-card p-4 dashboard-card h-100">
+          <div class="card-icon">
+            <i class="bi bi-file-earmark-bar-graph-fill"></i>
+          </div>
+          <h3 class="h5 fw-bold text-white mb-2">Academic Marks</h3>
+          <p class="text-secondary small mb-0">Inspect subject-wise internal assessments (IA1, IA2, IA3, CTA) and calculated CIE scores.</p>
+        </a>
+      </div>
+
+      <!-- Attendance Card -->
+      <div class="col-md-6 col-lg-4">
+        <a href="attendance.html" class="glass-card p-4 dashboard-card h-100">
+          <div class="card-icon">
+            <i class="bi bi-calendar2-check-fill"></i>
+          </div>
+          <h3 class="h5 fw-bold text-white mb-2">Attendance Summary</h3>
+          <p class="text-secondary small mb-0">Track visual metrics of subject-wise attendance with warnings for records under 75%.</p>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center text-secondary py-3">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Student Record Management System (SRMS). Dashboard.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Global Controller JS (one folder up) -->
+  <script src="../js/script.js"></script>
+</body>
+</html>

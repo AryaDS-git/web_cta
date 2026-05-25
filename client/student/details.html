@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Details | SRMS</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom Modern CSS (one folder up) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Top Glass Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-premium">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-premium" href="dashboard.html">
+        <i class="bi bi-mortarboard-fill me-2 text-primary"></i>SRMS Portal
+      </a>
+      <div class="ms-auto d-flex align-items-center">
+        <span class="text-white me-3 d-none d-sm-inline" id="user-greeting">Student</span>
+        <a href="#" class="btn btn-outline-danger btn-sm px-3 logout-btn" style="border-radius: 8px;">
+          <i class="bi bi-box-arrow-right me-1"></i>Logout
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Profile Details Section -->
+  <main class="container my-5 flex-grow-1 fade-in-section">
+    <!-- Breadcrumb and Navigation header -->
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center mb-4 gap-3">
+      <div>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-1">
+            <li class="breadcrumb-item"><a href="dashboard.html" class="text-primary text-decoration-none">Dashboard</a></li>
+            <li class="breadcrumb-item active text-white" aria-current="page">Profile</li>
+          </ol>
+        </nav>
+        <h1 class="h3 fw-bold text-white mb-0">Personal Profile</h1>
+      </div>
+      <a href="dashboard.html" class="btn btn-outline-premium btn-sm d-flex align-items-center gap-2">
+        <i class="bi bi-arrow-left"></i>
+        <span>Back to Dashboard</span>
+      </a>
+    </div>
+
+    <!-- Student Details Card -->
+    <div class="row">
+      <div class="col-lg-8">
+        <div class="glass-card p-4 p-sm-5">
+          <div class="d-flex align-items-center mb-4 pb-3 border-bottom border-white border-opacity-10">
+            <div class="d-flex align-items-center justify-content-center bg-primary bg-opacity-10 text-primary rounded-circle me-3" style="width: 50px; height: 50px; border: 1px solid rgba(99, 102, 241, 0.2);">
+              <i class="bi bi-person-bounding-box fs-4"></i>
+            </div>
+            <div>
+              <h3 class="h4 fw-bold text-white mb-0">Enrollment Identification</h3>
+              <p class="text-secondary small mb-0">Official registrar databases entries</p>
+            </div>
+          </div>
+
+          <!-- Dynamic Container loaded by JavaScript script.js -->
+          <div id="student-details-container">
+            <!-- Loader fallback -->
+            <div class="d-flex justify-content-center align-items-center py-5">
+              <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Loading...</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Quick Tips Sidebar -->
+      <div class="col-lg-4 mt-4 mt-lg-0">
+        <div class="glass-card p-4">
+          <h4 class="h5 fw-bold text-white mb-3"><i class="bi bi-info-circle me-2 text-info"></i>Need Changes?</h4>
+          <p class="text-secondary small mb-3">
+            Your profile parameters (Date of Birth, Name, USN) are read-locked in compliance with university registrar standards.
+          </p>
+          <p class="text-secondary small mb-0">
+            If your address or mobile number requires updates, please draft a request and contact the administrative office or your academic advisor.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center text-secondary py-3">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Student Record Management System (SRMS). Profile details.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Global Controller JS -->
+  <script src="../js/script.js"></script>
+</body>
+</html>

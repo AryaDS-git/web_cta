@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publish Attendance Records | SRMS</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom Modern CSS (one folder up) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Top Glass Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-premium">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-premium" href="dashboard.html">
+        <i class="bi bi-person-workspace me-2 text-primary"></i>Faculty Terminal
+      </a>
+      <div class="ms-auto d-flex align-items-center">
+        <span class="text-white me-3 d-none d-sm-inline" id="user-greeting">Faculty</span>
+        <a href="#" class="btn btn-outline-danger btn-sm px-3 logout-btn" style="border-radius: 8px;">
+          <i class="bi bi-box-arrow-right me-1"></i>Logout
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Upload Attendance Form Section -->
+  <main class="container my-5 flex-grow-1 fade-in-section">
+    <!-- Breadcrumb Header -->
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center mb-4 gap-3">
+      <div>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-1">
+            <li class="breadcrumb-item"><a href="dashboard.html" class="text-primary text-decoration-none">Dashboard</a></li>
+            <li class="breadcrumb-item active text-white" aria-current="page">Upload Attendance</li>
+          </ol>
+        </nav>
+        <h1 class="h3 fw-bold text-white mb-0">Publish Attendance Records</h1>
+      </div>
+      <a href="dashboard.html" class="btn btn-outline-premium btn-sm d-flex align-items-center gap-2">
+        <i class="bi bi-arrow-left"></i>
+        <span>Back to Dashboard</span>
+      </a>
+    </div>
+
+    <div class="row">
+      <div class="col-lg-8">
+        <div class="glass-card p-4 p-sm-5">
+          <h2 class="h4 fw-bold text-white mb-4 pb-2 border-bottom border-white border-opacity-10">Upload Attendance Form</h2>
+          
+          <!-- Status Feedback Messages -->
+          <div id="status-container"></div>
+
+          <form id="upload-attendance-form" novalidate>
+            <div class="row g-4">
+              <!-- Select Student -->
+              <div class="col-md-6">
+                <label for="student_id" class="form-label form-label-premium">Select Student</label>
+                <select class="form-select form-select-premium" id="student_id" required>
+                  <option value="" disabled selected>Loading students...</option>
+                </select>
+              </div>
+
+              <!-- Select Subject -->
+              <div class="col-md-6">
+                <label for="subject_id" class="form-label form-label-premium">Select Subject</label>
+                <select class="form-select form-select-premium" id="subject_id" required>
+                  <option value="" disabled selected>Loading subjects...</option>
+                </select>
+              </div>
+
+              <!-- Attendance Percentage -->
+              <div class="col-md-6">
+                <label for="attendance_percentage" class="form-label form-label-premium">Cumulative Attendance Percentage (%)</label>
+                <div class="input-group">
+                  <input type="number" class="form-control form-control-premium" id="attendance_percentage" min="0" max="100" placeholder="e.g. 85" required>
+                  <span class="input-group-text bg-dark bg-opacity-40 border-secondary border-opacity-10 text-white">%</span>
+                </div>
+              </div>
+
+              <!-- Submit -->
+              <div class="col-md-12 text-end mt-4">
+                <button type="submit" class="btn btn-premium px-4 py-2">Submit Attendance</button>
+              </div>
+
+            </div>
+          </form>
+
+        </div>
+      </div>
+
+      <!-- Quick Guidance -->
+      <div class="col-lg-4 mt-4 mt-lg-0">
+        <div class="glass-card p-4">
+          <h3 class="h5 fw-bold text-white mb-3"><i class="bi bi-info-circle text-info me-2"></i>Administration Guidelines</h3>
+          <ul class="text-secondary small ps-3 mb-0" style="line-height: 1.6;">
+            <li class="mb-2"><strong>Cumulative Count:</strong> The input must reflect the net cumulative attendance of the student in the subject from the inception of the term.</li>
+            <li class="mb-2"><strong>Boundaries:</strong> Accepts integer values from 0 (never attended) up to 100 (perfect attendance).</li>
+            <li class="mb-2"><strong>Low Attendance Warning:</strong> Setting attendance below 75% will trigger a visual warning badge on the student's dashboard.</li>
+            <li><strong>Updates:</strong> Re-uploading attendance overwrite preexisting percentages for that specific student-subject key immediately.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center text-secondary py-3">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Student Record Management System (SRMS). Attendance publishing.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Global Controller JS -->
+  <script src="../js/script.js"></script>
+</body>
+</html>

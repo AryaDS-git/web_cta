@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Record Management System</title>
+  <meta name="description" content="Explore and manage student profiles, attendance, and internal marks securely in real time.">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom Modern CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Main Hero Wrapper -->
+  <main class="container d-flex flex-column justify-content-center align-items-center flex-grow-1 py-5 fade-in-section">
+    <div class="row w-100 justify-content-center">
+      <div class="col-lg-8 col-xl-7 text-center">
+        <!-- Dashboard Glassmorphic Header Panel -->
+        <div class="glass-card p-5 mb-4">
+          <div class="mb-4">
+            <span class="badge bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 px-3 py-2 fs-7 uppercase tracking-wider rounded-pill">
+              Academic Portal v1.0.0
+            </span>
+          </div>
+          
+          <h1 class="display-4 fw-bold text-white mb-3" id="main-portal-title">
+            Student Record <br><span class="text-gradient">Management System</span>
+          </h1>
+          
+          <p class="lead text-secondary mb-5 px-md-4">
+            A state-of-the-art secure dashboard for students to access personal portfolios, marks, and attendance details, and for faculty to publish academic records instantly.
+          </p>
+
+          <!-- Navigation login buttons -->
+          <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+            <a href="student-login.html" class="btn btn-premium d-flex align-items-center justify-content-center gap-2 px-4 py-3" id="btn-goto-student-login">
+              <i class="bi bi-mortarboard-fill fs-5"></i>
+              <span>Student Login Portal</span>
+            </a>
+            <a href="faculty-login.html" class="btn btn-outline-premium d-flex align-items-center justify-content-center gap-2 px-4 py-3" id="btn-goto-faculty-login">
+              <i class="bi bi-person-workspace fs-5"></i>
+              <span>Faculty Login Portal</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Extra details/visual items -->
+        <div class="row g-4 mt-2">
+          <div class="col-sm-4 text-center">
+            <div class="text-white fw-bold fs-3">100%</div>
+            <div class="text-secondary small">Real-time Synchronization</div>
+          </div>
+          <div class="col-sm-4 text-center border-start border-white border-opacity-10">
+            <div class="text-white fw-bold fs-3">Secure</div>
+            <div class="text-secondary small">RBAC Login Guards</div>
+          </div>
+          <div class="col-sm-4 text-center border-start border-white border-opacity-10">
+            <div class="text-white fw-bold fs-3">Auto</div>
+            <div class="text-secondary small">CIE Formulas</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center text-secondary py-3">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Student Record Management System (SRMS). Crafted for excellence.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Global Controller JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
